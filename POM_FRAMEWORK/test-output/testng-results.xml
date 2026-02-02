@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-01T19:29:01 IST" name="Default suite" finished-at="2026-02-01T19:29:04 IST" duration-ms="3915">
+    <groups>
+    </groups>
+    <test started-at="2026-02-01T19:29:01 IST" name="Default test" finished-at="2026-02-01T19:29:04 IST" duration-ms="3915">
+      <class name="com.saucedemo.testscripts.TC_101">
+        <test-method signature="tc101()[pri:0, instance:com.saucedemo.testscripts.TC_101@33d512c1]" started-at="2026-02-01T19:29:01 IST" name="tc101" finished-at="2026-02-01T19:29:04 IST" duration-ms="3902" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc101 -->
+      </class> <!-- com.saucedemo.testscripts.TC_101 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
